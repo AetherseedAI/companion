@@ -40,7 +40,7 @@
 
 [Unit]
 Description=AetherSeed Companion - kiosk console on tty1
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 After=aetherseed-gui.service systemd-user-sessions.service
 Wants=aetherseed-gui.service
 Conflicts=getty@tty1.service

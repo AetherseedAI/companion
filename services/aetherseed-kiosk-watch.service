@@ -11,7 +11,7 @@
 
 [Unit]
 Description=AetherSeed Companion - keeps the console on the screen
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 After=aetherseed-kiosk.service aetherseed-gui.service
 Wants=aetherseed-kiosk.service
 

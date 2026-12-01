@@ -8,7 +8,7 @@
 
 [Unit]
 Description=AetherSeed Companion - first start (clock and the unit's own Wi-Fi)
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 After=NetworkManager.service aetherseed-proxy.service
 
 [Service]

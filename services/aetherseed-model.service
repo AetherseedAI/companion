@@ -4,7 +4,7 @@
 # and restarts the proxies. Refused or failed, the old model keeps serving.
 [Unit]
 Description=AetherSeed Companion - switch the served model
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 
 [Service]
 Type=oneshot

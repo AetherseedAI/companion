@@ -13,7 +13,7 @@
 
 [Unit]
 Description=AetherSeed Companion - its own Wi-Fi only while no cable is linked
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 After=NetworkManager.service
 Wants=NetworkManager.service
 

@@ -10,7 +10,7 @@
 
 [Unit]
 Description=AetherSeed Companion - first start asked for at the unit's screen
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 
 [Path]
 PathExists=/run/aetherseed-gui/first-start-request

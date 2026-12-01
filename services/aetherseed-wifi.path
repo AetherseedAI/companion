@@ -1,6 +1,6 @@
 [Unit]
 Description=AetherSeed Companion - a home Wi-Fi, asked for at the console
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 
 [Path]
 PathExists=/run/aetherseed-gui/wifi-request

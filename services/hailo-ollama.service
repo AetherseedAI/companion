@@ -6,7 +6,7 @@
 
 [Unit]
 Description=AetherSeed Companion - Hailo LLM server
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 After=network.target
 # An appliance must always come back. Never stop trying to restart.
 StartLimitIntervalSec=0

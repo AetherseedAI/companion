@@ -14,7 +14,7 @@
 
 [Unit]
 Description=AetherSeed Companion - console
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 After=aetherseed-proxy.service network.target
 Wants=aetherseed-proxy.service
 StartLimitIntervalSec=0

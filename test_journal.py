@@ -63,7 +63,7 @@ class TheFile(unittest.TestCase):
         self.assertIn("· stew\n", open(j.path, encoding="utf-8").read())
 
     def test_who_writes_an_entry(self):
-        for who in ("steward", "owner", "linea", ""):
+        for who in ("steward", "owner", "sam", ""):
             self.assertTrue(J.writes_an_entry(who, "factual"), who)
         for who in ("Reader", "Trainer", "Haven", "Claude"):
             self.assertFalse(J.writes_an_entry(who, "factual"), who)
@@ -273,7 +273,7 @@ class TurningItOn(unittest.TestCase):
         root.store_interaction("My dog is called Pim.", "I run the Qwen3:1.7b model.", speaker="steward")
         root.store_interaction("Song of Songs 1:7", "...", speaker="Reader")
         root.store_interaction("Which model do you run?", "Qwen3:1.7b", speaker="Trainer")
-        root.store_interaction("I like the harbour.", "Nice.", speaker="linea")
+        root.store_interaction("I like the harbour.", "Nice.", speaker="sam")
         root.store.conn.close() if hasattr(root.store, "conn") else None
         self.before = open(os.path.join(self.dir, "memory.db"), "rb").read()
 

@@ -6,7 +6,7 @@
 
 [Unit]
 Description=AetherSeed Companion - proxy
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 After=hailo-ollama.service network.target
 Wants=hailo-ollama.service
 StartLimitIntervalSec=0

@@ -6,7 +6,7 @@
 
 [Unit]
 Description=AetherSeed Companion - orderly shutdown requested from the console
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 
 [Service]
 Type=oneshot

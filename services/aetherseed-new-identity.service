@@ -13,7 +13,7 @@
 
 [Unit]
 Description=AetherSeed Companion - a new identity for a card copied from a source
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 DefaultDependencies=no
 After=systemd-remount-fs.service
 Before=sysinit.target ssh.service sshd-keygen.service NetworkManager.service

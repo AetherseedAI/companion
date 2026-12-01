@@ -10,7 +10,7 @@
 # Made and removed by tools/people.py (as root); not enabled by the installer.
 [Unit]
 Description=AetherSeed Companion - proxy for one more person (%i)
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 After=hailo-ollama.service network.target aetherseed-proxy.service
 Wants=hailo-ollama.service
 StartLimitIntervalSec=0

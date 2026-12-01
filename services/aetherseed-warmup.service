@@ -17,7 +17,7 @@
 
 [Unit]
 Description=AetherSeed Companion - NPU warm-up
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 After=hailo-ollama.service
 Wants=hailo-ollama.service
 

@@ -12,7 +12,7 @@
 # is in its own state directory. The video group is for vcgencmd, which reads
 # the board's temperature and rails through /dev/vcio_gencmd (root:video, 660).
 Description=AetherSeed Companion - keepalive and degradation log (R&D)
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 After=hailo-ollama.service
 Wants=hailo-ollama.service
 StartLimitIntervalSec=0

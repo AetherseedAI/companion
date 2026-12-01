@@ -3,7 +3,7 @@
 # sees it and starts the switch. /run is tmpfs: a request never survives a boot.
 [Unit]
 Description=AetherSeed Companion - a model switch asked for at the console
-Documentation=https://github.com/kommandantvold-ops/aetherseed-local
+Documentation=https://github.com/AetherseedAI/companion
 
 [Path]
 PathExists=/run/aetherseed-gui/model-request
