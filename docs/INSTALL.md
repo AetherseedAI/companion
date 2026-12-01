@@ -36,8 +36,8 @@ Most of that hour is the HailoRT build, which runs on its own.
 
    ```bash
    sudo apt update && sudo apt full-upgrade -y && sudo reboot
-   git clone https://github.com/kommandantvold-ops/aetherseed-local.git
-   cd aetherseed-local
+   git clone https://github.com/AetherseedAI/companion.git
+   cd companion
    ```
 
    Do the full upgrade now, before Step 2: the chip's driver is built for the
@@ -57,7 +57,7 @@ sudo reboot
 After the restart:
 
 ```bash
-cd aetherseed-local
+cd companion
 sudo bash tools/hailo/check.sh       # "ready" when the chip runs 5.5.0
 ```
 
@@ -124,7 +124,7 @@ it from here.
 Your companion's memory, people and settings are not touched by an update.
 
 ```bash
-cd aetherseed-local
+cd companion
 sudo systemctl stop nftables         # opens the firewall for the update (if it has one)
 git pull
 hailortcli --version                 # 5.5.0? then skip the next line

@@ -13,7 +13,9 @@
   <a href="docs/INSTALL.md">Install</a> ·
   <a href="docs/INSTALL.md#update-a-unit-that-already-runs">Update</a> ·
   <a href="docs/manual/">User manual</a> ·
-  <a href="CHANGELOG.md">Changes</a>
+  <a href="CHANGELOG.md">Changes</a> ·
+  <a href="CONTRIBUTING.md">Feedback</a> ·
+  <a href="SECURITY.md">Security</a>
 </p>
 
 > **A work in progress.** The Companion is young and still changing week by
@@ -50,8 +52,8 @@ The [install guide](docs/INSTALL.md) takes you from a fresh card to the first
 start, in four steps and about an hour, most of it waiting for a build.
 
 ```bash
-git clone https://github.com/kommandantvold-ops/aetherseed-local.git
-cd aetherseed-local
+git clone https://github.com/AetherseedAI/companion.git
+cd companion
 sudo bash tools/hailo/build.sh        # HailoRT 5.5.0 and the model, from Hailo's sources
 sudo bash tools/hailo/install.sh      # then: sudo reboot
 sudo bash tools/hailo/check.sh
